@@ -1,4 +1,5 @@
 #include<stdio.h>
-void main(){
+void main()
+{
 printf("*\n\t*\n\t\t*"); 
 }
